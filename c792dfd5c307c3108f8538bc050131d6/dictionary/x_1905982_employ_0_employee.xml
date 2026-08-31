@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="214d975dc347c3108f8538bc0501315d" label="Employee" max_length="40" name="x_1905982_employ_0_employee" type="collection">
+        <element label="Emergency Contact Name" max_length="40" name="emergency_contact_name" type="string"/>
+        <element choice="3" default="pending_onboarding" label="Employment Status" mandatory="true" max_length="40" name="employment_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Pending Onboarding" sequence="0" value="pending_onboarding"/>
+                <element inactive_on_update="false" label="Offboarding" sequence="2" value="offboarding"/>
+                <element inactive_on_update="false" label="Inactive" sequence="3" value="inactive"/>
+                <element inactive_on_update="false" label="Active" sequence="1" value="active"/>
+            </choice>
+        </element>
+        <element label="Employee Number" mandatory="true" max_length="40" name="employee_number" type="string"/>
+        <element label="Joining Date" mandatory="true" max_length="255" name="joining_date" type="glide_date"/>
+        <element label="Personal Email" max_length="40" name="personal_email" type="string"/>
+        <element label="Emergency Contact Number" max_length="255" name="emergency_contact_number" type="phone_number_e164"/>
+        <element label="Work Location" max_length="40" name="work_location" type="string"/>
+        <element choice="1" label="Employment Type" mandatory="true" max_length="40" name="employment_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Full Time" sequence="0" value="full_time"/>
+                <element inactive_on_update="false" label="Intern" sequence="3" value="intern"/>
+                <element inactive_on_update="false" label="Part Time" sequence="1" value="part_time"/>
+                <element inactive_on_update="false" label="Contract" sequence="2" value="contract"/>
+            </choice>
+        </element>
+        <element label="user" mandatory="true" max_length="32" name="full_name" reference="sys_user" type="reference"/>
+        <index name="index">
+            <element name="full_name"/>
+        </index>
+    </element>
+</database>
