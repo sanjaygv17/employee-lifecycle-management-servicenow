@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="m2m_search_context_config_search_source">
+    <m2m_search_context_config_search_source action="INSERT_OR_UPDATE">
+        <order>200</order>
+        <search_context_config display_value="Employee Lifecycle Management - Workspace Search">c46b2d21040b07106146f99c6407e870</search_context_config>
+        <source display_value="Employee Lifecycle Management - x_1905982_employ_0">ce6b2161c30b07108f8538bc05013124</source>
+        <sys_class_name>m2m_search_context_config_search_source</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-31 16:00:52</sys_created_on>
+        <sys_id>7a6be161c30b07108f8538bc05013181</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Employee Lifecycle Management" source="x_1905982_employ_0">c792dfd5c307c3108f8538bc050131d6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Lifecycle Management">c792dfd5c307c3108f8538bc050131d6</sys_scope>
+        <sys_update_name>m2m_search_context_config_search_source_7a6be161c30b07108f8538bc05013181</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-31 16:00:52</sys_updated_on>
+    </m2m_search_context_config_search_source>
+</record_update>

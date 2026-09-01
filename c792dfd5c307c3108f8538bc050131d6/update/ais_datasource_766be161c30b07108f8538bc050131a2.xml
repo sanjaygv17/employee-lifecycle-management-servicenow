@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_datasource">
+    <ais_datasource action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <conflict>false</conflict>
+        <filter/>
+        <force_late_binding>false</force_late_binding>
+        <name>Employee Table</name>
+        <retention_policy/>
+        <source>x_1905982_employ_0_employee</source>
+        <sys_class_name>ais_datasource</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-31 16:00:52</sys_created_on>
+        <sys_id>766be161c30b07108f8538bc050131a2</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Employee Table</sys_name>
+        <sys_package display_value="Employee Lifecycle Management" source="x_1905982_employ_0">c792dfd5c307c3108f8538bc050131d6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Lifecycle Management">c792dfd5c307c3108f8538bc050131d6</sys_scope>
+        <sys_update_name>ais_datasource_766be161c30b07108f8538bc050131a2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-31 16:00:53</sys_updated_on>
+        <type>internal</type>
+    </ais_datasource>
+</record_update>

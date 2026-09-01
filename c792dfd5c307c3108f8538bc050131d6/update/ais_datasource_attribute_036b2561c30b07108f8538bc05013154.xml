@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_datasource_attribute">
+    <ais_datasource_attribute action="INSERT_OR_UPDATE">
+        <attribute display_value="index_attachments">2dd8f14753320010ffaaddeeff7b1293</attribute>
+        <datasource display_value="Onboarding Task Table">036b2561c30b07108f8538bc05013153</datasource>
+        <source>x_1905982_employ_0_onboarding_task</source>
+        <sys_class_name>ais_datasource_attribute</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-31 16:00:53</sys_created_on>
+        <sys_id>036b2561c30b07108f8538bc05013154</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Employee Lifecycle Management" source="x_1905982_employ_0">c792dfd5c307c3108f8538bc050131d6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Lifecycle Management">c792dfd5c307c3108f8538bc050131d6</sys_scope>
+        <sys_update_name>ais_datasource_attribute_036b2561c30b07108f8538bc05013154</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-31 16:00:53</sys_updated_on>
+        <value>false</value>
+    </ais_datasource_attribute>
+</record_update>

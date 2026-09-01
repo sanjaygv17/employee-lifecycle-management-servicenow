@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_analytics_bucket">
+    <sys_analytics_bucket action="INSERT_OR_UPDATE">
+        <analytics_channel display_value="NextExperience">c8ae7e45732130107d804c9885f6a7a5</analytics_channel>
+        <application_name>Employee Lifecycle Management</application_name>
+        <bucket_document_id>086b2d21880b0710bebdfe5f74387893</bucket_document_id>
+        <bucket_metadata/>
+        <bucket_metadata_customer_override/>
+        <bucket_table_name>sys_ux_page_registry</bucket_table_name>
+        <bucket_type/>
+        <enable_unauthenticated_user_tracking>false</enable_unauthenticated_user_tracking>
+        <enabled>true</enabled>
+        <internal_name_for_index>x_1905982_employ_0.sys_ux_page_registry.086b2d21880b0710bebdfe5f74387893</internal_name_for_index>
+        <sys_class_name>sys_analytics_bucket</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-31 16:01:27</sys_created_on>
+        <sys_id>9f8b21a1c30b07108f8538bc05013114</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Employee Lifecycle Management</sys_name>
+        <sys_package display_value="Employee Lifecycle Management" source="x_1905982_employ_0">c792dfd5c307c3108f8538bc050131d6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Lifecycle Management">c792dfd5c307c3108f8538bc050131d6</sys_scope>
+        <sys_update_name>sys_analytics_bucket_9f8b21a1c30b07108f8538bc05013114</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-31 16:01:27</sys_updated_on>
+    </sys_analytics_bucket>
+</record_update>

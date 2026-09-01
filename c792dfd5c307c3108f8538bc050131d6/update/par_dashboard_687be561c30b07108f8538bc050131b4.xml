@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard">
+    <par_dashboard action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <base_dashboard/>
+        <certified>false</certified>
+        <description/>
+        <experience/>
+        <grid>48</grid>
+        <name>Employee Lifecycle Management</name>
+        <sys_class_name>par_dashboard</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-31 16:00:59</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>687be561c30b07108f8538bc050131b4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Employee Lifecycle Management</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Employee Lifecycle Management" source="x_1905982_employ_0">c792dfd5c307c3108f8538bc050131d6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Lifecycle Management">c792dfd5c307c3108f8538bc050131d6</sys_scope>
+        <sys_update_name>par_dashboard_687be561c30b07108f8538bc050131b4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-31 16:00:59</sys_updated_on>
+        <sys_ux_app_config/>
+        <sys_ux_app_route/>
+        <sys_ux_macroponent/>
+        <sys_ux_screen/>
+        <sys_ux_screen_type/>
+    </par_dashboard>
+</record_update>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element db_object_id="214d975dc347c3108f8538bc0501315d" label="Employee" max_length="40" name="x_1905982_employ_0_employee" type="collection">
+    <element db_object_id="214d975dc347c3108f8538bc0501315d" label="Employee" max_length="40" name="x_1905982_employ_0_employee" text_index="true" type="collection">
         <element label="Emergency Contact Name" max_length="40" name="emergency_contact_name" type="string"/>
         <element choice="3" default="pending_onboarding" label="Employment Status" mandatory="true" max_length="40" name="employment_status" type="choice">
             <choice>

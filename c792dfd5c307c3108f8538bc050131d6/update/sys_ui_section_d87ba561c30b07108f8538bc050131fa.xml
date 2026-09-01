@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="" section_id="d87ba561c30b07108f8538bc050131fa" sys_domain="global" table="x_1905982_employ_0_onboarding_request" version="3" view="workspace-employee-lifecycle-management-0">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>number</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-31 16:00:59</sys_created_on>
+            <sys_id>207be561c30b07108f8538bc05013134</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1905982_employ_0_onboarding_request" sys_domain="global" view="c46b2d21c00b07108172180ae8063a6f">d87ba561c30b07108f8538bc050131fa</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-31 16:00:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>employee</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-31 16:00:59</sys_created_on>
+            <sys_id>a47be561c30b07108f8538bc0501312a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1905982_employ_0_onboarding_request" sys_domain="global" view="c46b2d21c00b07108172180ae8063a6f">d87ba561c30b07108f8538bc050131fa</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-31 16:00:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>joining_date</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-31 16:00:59</sys_created_on>
+            <sys_id>a87be561c30b07108f8538bc0501312f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1905982_employ_0_onboarding_request" sys_domain="global" view="c46b2d21c00b07108172180ae8063a6f">d87ba561c30b07108f8538bc050131fa</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-31 16:00:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>department</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-31 16:00:58</sys_created_on>
+            <sys_id>e87be561c30b07108f8538bc05013100</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1905982_employ_0_onboarding_request" sys_domain="global" view="c46b2d21c00b07108172180ae8063a6f">d87ba561c30b07108f8538bc050131fa</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-31 16:00:58</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>hiring_manager</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-31 16:00:59</sys_created_on>
+            <sys_id>207be561c30b07108f8538bc0501312d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1905982_employ_0_onboarding_request" sys_domain="global" view="c46b2d21c00b07108172180ae8063a6f">d87ba561c30b07108f8538bc050131fa</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-31 16:00:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>requested_by</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-31 16:00:58</sys_created_on>
+            <sys_id>dc7ba561c30b07108f8538bc050131fe</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1905982_employ_0_onboarding_request" sys_domain="global" view="c46b2d21c00b07108172180ae8063a6f">d87ba561c30b07108f8538bc050131fa</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-31 16:00:58</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>cmdb_ci</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-31 16:00:59</sys_created_on>
+            <sys_id>247be561c30b07108f8538bc0501312b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1905982_employ_0_onboarding_request" sys_domain="global" view="c46b2d21c00b07108172180ae8063a6f">d87ba561c30b07108f8538bc050131fa</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-31 16:00:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>active</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-31 16:00:58</sys_created_on>
+            <sys_id>d07ba561c30b07108f8538bc050131fd</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1905982_employ_0_onboarding_request" sys_domain="global" view="c46b2d21c00b07108172180ae8063a6f">d87ba561c30b07108f8538bc050131fa</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-31 16:00:58</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-31 16:00:59</sys_created_on>
+            <sys_id>247be561c30b07108f8538bc05013132</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1905982_employ_0_onboarding_request" sys_domain="global" view="c46b2d21c00b07108172180ae8063a6f">d87ba561c30b07108f8538bc050131fa</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-31 16:00:59</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>priority</element>
+            <position>9</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-31 16:00:58</sys_created_on>
+            <sys_id>647be561c30b07108f8538bc05013103</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1905982_employ_0_onboarding_request" sys_domain="global" view="c46b2d21c00b07108172180ae8063a6f">d87ba561c30b07108f8538bc050131fa</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-31 16:00:58</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>state</element>
+            <position>10</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-31 16:00:59</sys_created_on>
+            <sys_id>287be561c30b07108f8538bc05013130</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1905982_employ_0_onboarding_request" sys_domain="global" view="c46b2d21c00b07108172180ae8063a6f">d87ba561c30b07108f8538bc050131fa</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-31 16:00:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>onboarding_status</element>
+            <position>11</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-31 16:00:58</sys_created_on>
+            <sys_id>687be561c30b07108f8538bc05013101</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1905982_employ_0_onboarding_request" sys_domain="global" view="c46b2d21c00b07108172180ae8063a6f">d87ba561c30b07108f8538bc050131fa</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-31 16:00:58</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>assigned_to</element>
+            <position>12</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-31 16:00:59</sys_created_on>
+            <sys_id>ac7be561c30b07108f8538bc0501312d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1905982_employ_0_onboarding_request" sys_domain="global" view="c46b2d21c00b07108172180ae8063a6f">d87ba561c30b07108f8538bc050131fa</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-31 16:00:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>remarks</element>
+            <position>13</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-31 16:00:58</sys_created_on>
+            <sys_id>6c7ba561c30b07108f8538bc050131ff</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1905982_employ_0_onboarding_request" sys_domain="global" view="c46b2d21c00b07108172180ae8063a6f">d87ba561c30b07108f8538bc050131fa</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-31 16:00:58</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>orientation_required</element>
+            <position>14</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-31 16:00:59</sys_created_on>
+            <sys_id>a07be561c30b07108f8538bc0501312c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1905982_employ_0_onboarding_request" sys_domain="global" view="c46b2d21c00b07108172180ae8063a6f">d87ba561c30b07108f8538bc050131fa</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-31 16:00:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>access_required</element>
+            <position>15</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-31 16:00:58</sys_created_on>
+            <sys_id>507ba561c30b07108f8538bc050131fe</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1905982_employ_0_onboarding_request" sys_domain="global" view="c46b2d21c00b07108172180ae8063a6f">d87ba561c30b07108f8538bc050131fa</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-31 16:00:58</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>equipment_required</element>
+            <position>16</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-31 16:00:59</sys_created_on>
+            <sys_id>a07be561c30b07108f8538bc05013133</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1905982_employ_0_onboarding_request" sys_domain="global" view="c46b2d21c00b07108172180ae8063a6f">d87ba561c30b07108f8538bc050131fa</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-31 16:00:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>17</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-31 16:00:58</sys_created_on>
+            <sys_id>287be561c30b07108f8538bc05013129</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1905982_employ_0_onboarding_request" sys_domain="global" view="c46b2d21c00b07108172180ae8063a6f">d87ba561c30b07108f8538bc050131fa</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-31 16:00:58</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>short_description</element>
+            <position>18</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-31 16:00:59</sys_created_on>
+            <sys_id>a47be561c30b07108f8538bc05013131</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1905982_employ_0_onboarding_request" sys_domain="global" view="c46b2d21c00b07108172180ae8063a6f">d87ba561c30b07108f8538bc050131fa</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-31 16:00:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>description</element>
+            <position>19</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-31 16:00:58</sys_created_on>
+            <sys_id>e47be561c30b07108f8538bc05013102</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1905982_employ_0_onboarding_request" sys_domain="global" view="c46b2d21c00b07108172180ae8063a6f">d87ba561c30b07108f8538bc050131fa</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-31 16:00:58</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>work_notes</element>
+            <position>20</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-31 16:00:59</sys_created_on>
+            <sys_id>2c7be561c30b07108f8538bc0501312e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1905982_employ_0_onboarding_request" sys_domain="global" view="c46b2d21c00b07108172180ae8063a6f">d87ba561c30b07108f8538bc050131fa</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-31 16:00:59</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption/>
+            <header>false</header>
+            <name>x_1905982_employ_0_onboarding_request</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-31 16:00:58</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>d87ba561c30b07108f8538bc050131fa</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1905982_employ_0_onboarding_request</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Employee Lifecycle Management" source="x_1905982_employ_0">c792dfd5c307c3108f8538bc050131d6</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Employee Lifecycle Management">c792dfd5c307c3108f8538bc050131d6</sys_scope>
+            <sys_update_name>sys_ui_section_d87ba561c30b07108f8538bc050131fa</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-31 16:00:58</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Workspace Employee Lifecycle Management 0" name="workspace-employee-lifecycle-management-0">c46b2d21c00b07108172180ae8063a6f</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

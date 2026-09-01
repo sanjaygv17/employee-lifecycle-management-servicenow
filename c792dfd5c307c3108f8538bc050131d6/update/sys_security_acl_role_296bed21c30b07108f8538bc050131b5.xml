@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-31 16:00:47</sys_created_on>
+        <sys_id>296bed21c30b07108f8538bc050131b5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x.1905982.employee-lifecycle-management.*.x_1905982_employ_0.user</sys_name>
+        <sys_package display_value="Employee Lifecycle Management" source="x_1905982_employ_0">c792dfd5c307c3108f8538bc050131d6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Lifecycle Management">c792dfd5c307c3108f8538bc050131d6</sys_scope>
+        <sys_security_acl display_value="x.1905982.employee-lifecycle-management.*">cc6b2d21ca0b07106232771ff788046f</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_296bed21c30b07108f8538bc050131b5</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-31 16:00:47</sys_updated_on>
+        <sys_user_role display_value="x_1905982_employ_0.user" name="x_1905982_employ_0.user">4b921319c307c3108f8538bc05013101</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

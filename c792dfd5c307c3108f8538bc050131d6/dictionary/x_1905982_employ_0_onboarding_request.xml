@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="f393212dc38707108f8538bc05013116" extends="task" label="Onboarding Request" max_length="40" name="x_1905982_employ_0_onboarding_request" text_index="true" type="collection">
+        <element label="Employee" max_length="32" name="employee" reference="x_1905982_employ_0_employee" type="reference"/>
+        <element label="Remarks" max_length="40" name="remarks" type="string"/>
+        <element label="Joining Date" max_length="255" name="joining_date" type="glide_date"/>
+        <element label="Department" max_length="32" name="department" reference="cmn_department" type="reference"/>
+        <element choice="1" default="draft" label="Onboarding Status" max_length="40" name="onboarding_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Draft" sequence="0" value="draft"/>
+                <element inactive_on_update="false" label="Pending Approval" sequence="2" value="pending_approval"/>
+                <element inactive_on_update="false" label="Approved" sequence="6" value="approved"/>
+                <element inactive_on_update="false" label="Submitted" sequence="1" value="submitted"/>
+                <element inactive_on_update="false" label="Cancelled" sequence="5" value="cancelled"/>
+                <element inactive_on_update="false" label="Completed" sequence="4" value="completed"/>
+                <element inactive_on_update="false" label="In Progress" sequence="3" value="in_progress"/>
+            </choice>
+        </element>
+        <element label="Orientation Required" max_length="255" name="orientation_required" type="boolean"/>
+        <element label="Requested By" max_length="32" name="requested_by" reference="sys_user" type="reference"/>
+        <element label="Equipment Required" max_length="255" name="equipment_required" type="boolean"/>
+        <element label="Access Required" max_length="255" name="access_required" type="boolean"/>
+        <element label="Hiring Manager" max_length="32" name="hiring_manager" reference="sys_user" type="reference"/>
+    </element>
+</database>
